@@ -2,9 +2,9 @@ const { defineConfig } = require("cypress");
 
 module.exports = defineConfig({
   env: {
-    emailDefault: 'email@email.com',
-    passwordDefault: '123456',
-    nameDefault: 'test'
+    emailDefault: process.env.CypressAccountEmail,
+    passwordDefault: process.env.CypressAccountPassword,
+    nameDefault: process.env.CypressAccountName
   },
   reporter: 'cypress-mochawesome-reporter',
   reporterOptions: {
